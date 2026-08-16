@@ -13,3 +13,6 @@
 
 查看更多详细的信息  ==>  [独立开发者出海导航站](https://indiehackertools.top/)
 
+## AI 调研与验证
+
+- [IdeaHunter](https://ideahunter.today) - 用公开信号、用户痛点、市场证据、MVP 范围和变现路径，帮助独立开发者发现更有需求依据的 app 与 micro-SaaS 创业想法。
